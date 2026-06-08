@@ -1,0 +1,31 @@
+CREATE TABLE IF NOT EXISTS assets (
+    territory TEXT,
+    country TEXT,
+    city TEXT,
+    office TEXT,
+    company TEXT,
+    device_type TEXT,
+    purchase_vendor TEXT,
+    manufacturer_brand TEXT,
+    device_model TEXT,
+    serial_number TEXT UNIQUE,
+    status TEXT,
+    purchase_cer_number TEXT,
+    purchase_date TEXT,
+    asset_number TEXT,
+    storage_location TEXT,
+    device_name TEXT,
+    remark TEXT,
+    deployed_to TEXT,
+    UNIQUE (
+        device_type,
+        purchase_cer_number,
+        purchase_date,
+        asset_number,
+        device_name,
+        device_model,
+        country,
+        city,
+        office
+    )
+);
